@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Property Lucknow Lucknow"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "client_display_name": "Property Lucknow Lucknow",
+ "headline_variant": "H3",
+ "hero_weight_kb": 442,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "shared-scenes: s1-s2 unique per client (character sheet + 2 gens); s3-s6 from shared group S11-hindi_belt-festive_lights-g2; mechanical PIL paste composite (pixel-diff 0); nameboard via nameboard.py",
+ "phone": "+91 81150 64477",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "The salary message",
+   "n": 1,
+   "portal": "laptop screen (salary message)",
+   "title": "First Salary"
+  },
+  {
+   "line": "Roommates and chaos",
+   "n": 2,
+   "portal": "window",
+   "title": "The Shared Room"
+  },
+  {
+   "line": "Where the furniture goes",
+   "n": 3,
+   "portal": "mirror in the show flat",
+   "title": "Imagining Home"
+  },
+  {
+   "line": "Proud parents, far away",
+   "n": 4,
+   "portal": "laptop screen",
+   "title": "Parents on the Call"
+  },
+  {
+   "line": "Own door, own keys",
+   "n": 5,
+   "portal": "front door",
+   "title": "Own Keys"
+  },
+  {
+   "line": "With Property Lucknow Lucknow",
+   "n": 6,
+   "portal": "nameboard visible",
+   "title": "Housewarming"
+  }
+ ],
+ "slug": "property-sultanpur-road-lucknow",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "style": "festive_lights"
+}
