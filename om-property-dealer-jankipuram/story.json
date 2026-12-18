@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#7E8C6F",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Om Property Dealer Lucknow"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Om Property Dealer Lucknow",
+ "headline_variant": "H2",
+ "hero_weight_kb": 447,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "shared-scenes: s1-s2 unique per client (character sheet + 2 gens); s3-s6 from shared group S03-hindi_belt-documentary_natural-g2; mechanical PIL paste composite (pixel-diff 0); nameboard via nameboard.py",
+ "phone": "+91 97947 61531",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A layout on a notepad",
+   "n": 1,
+   "portal": "notepad sketch",
+   "title": "Sketching Dreams"
+  },
+  {
+   "line": "Holding hands, planning ahead",
+   "n": 2,
+   "portal": "tablet screen",
+   "title": "The Loan Desk"
+  },
+  {
+   "line": "One window, highlighted",
+   "n": 3,
+   "portal": "the highlighted unit window on the board",
+   "title": "Choosing Our Unit"
+  },
+  {
+   "line": "A key tied with a ribbon",
+   "n": 4,
+   "portal": "front door",
+   "title": "The Ribbon Key"
+  },
+  {
+   "line": "Sweets and a lamp",
+   "n": 5,
+   "portal": "bedroom window",
+   "title": "Across the Threshold"
+  },
+  {
+   "line": "With Om Property Dealer Lucknow",
+   "n": 6,
+   "portal": "nameboard through the window",
+   "title": "Our First Home"
+  }
+ ],
+ "slug": "om-property-dealer-jankipuram",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "style": "documentary_natural"
+}
